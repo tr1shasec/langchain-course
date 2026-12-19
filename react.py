@@ -14,6 +14,7 @@ def triple(num: float) -> float:
     """
     return float(num) * 3
 
+
 tools = [TavilySearch(max_results=1), triple]
 
 llm = ChatOpenAI(model="gpt-5.2", temperature=0).bind_tools(tools)
